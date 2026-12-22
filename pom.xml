@@ -67,7 +67,8 @@
 		<license.custom.license.email>erwin@muellerpublic.de</license.custom.license.email>
 		<!-- versions -->
 		<jmejfx.custom.jme3.version>3.7.0-stable</jmejfx.custom.jme3.version>
-		<jmejfx.custom.javafx.version>23.0.1</jmejfx.custom.javafx.version>
+		<jmejfx.custom.javafx.version>27.0.1.1</jmejfx.custom.javafx.version>
+		<maven.compiler.release>25</maven.compiler.release>
 	</properties>
 
 	<licenses>
