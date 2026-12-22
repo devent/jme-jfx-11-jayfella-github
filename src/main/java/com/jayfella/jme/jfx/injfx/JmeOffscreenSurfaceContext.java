@@ -30,9 +30,9 @@ import com.jayfella.jme.jfx.injfx.input.JfxKeyInput;
 import com.jayfella.jme.jfx.injfx.input.JfxMouseInput;
 import com.jme3.input.JoyInput;
 import com.jme3.input.TouchInput;
-import com.jme3.opencl.Context;
 import com.jme3.renderer.Renderer;
 import com.jme3.system.AppSettings;
+import com.jme3.system.Displays;
 import com.jme3.system.JmeContext;
 import com.jme3.system.JmeSystem;
 import com.jme3.system.SystemListener;
@@ -178,11 +178,6 @@ public class JmeOffscreenSurfaceContext implements JmeContext {
     }
 
     @Override
-    public Context getOpenCLContext() {
-        return null;
-    }
-
-    @Override
     public JfxMouseInput getMouseInput() {
         return mouseInput;
     }
@@ -271,5 +266,15 @@ public class JmeOffscreenSurfaceContext implements JmeContext {
     @Override
     public int getWindowYPosition() {
         return getBackgroundContext().getWindowYPosition();
+    }
+
+    @Override
+    public Displays getDisplays() {
+        return null;
+    }
+
+    @Override
+    public int getPrimaryDisplay() {
+        return 0;
     }
 }
